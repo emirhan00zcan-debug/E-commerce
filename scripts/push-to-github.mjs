@@ -57,8 +57,15 @@ async function deploy() {
             dir,
             remote: 'origin',
             ref: 'main',
-            url: `https://${token}@github.com/emirhan00zcan-debug/E-commerce.git`,
-            force: true
+            url: remoteUrl,
+            force: true,
+            onAuth: (url) => {
+                console.log(`Authenticating for: ${url}`);
+                return {
+                    username: token,
+                    password: ''
+                };
+            }
         });
 
         console.log('Deployment successful!');
