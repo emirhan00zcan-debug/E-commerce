@@ -59,7 +59,10 @@ async function deploy() {
             ref: 'main',
             url: remoteUrl,
             force: true,
-            onAuth: () => ({ username: token })
+            onAuth: () => ({
+                username: 'emirhan00zcan-debug',
+                password: token
+            })
         });
 
         console.log('Deployment successful!');
