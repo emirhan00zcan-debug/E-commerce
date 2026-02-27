@@ -1,0 +1,174 @@
+[
+  {
+    "id": "1",
+    "slug": "orion-kristal-avize",
+    "name": "Orion Kristal Avize",
+    "category": "chandeliers",
+    "price": 24999,
+    "manufacturer": "Orion Lighting Systems",
+    "lumens": 4500,
+    "wattage": 45,
+    "material": "Swarovski Kristal & Titanyum",
+    "description": "Geleceğin estetiğini kristal zarafetiyle buluşturan Orion, yaşam alanlarınıza anti-gravity bir atmosfer katar.",
+    "features": [
+      {
+        "label": "Işık Gücü",
+        "value": "4500 Lümen"
+      },
+      {
+        "label": "Enerji Sınıfı",
+        "value": "A++"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Swarovski Kristal & Titanyum"
+      }
+    ],
+    "installment_plans": [
+      {
+        "bank": "Ziraat Bankası",
+        "months": 6,
+        "total": 24999
+      },
+      {
+        "bank": "Garanti BBVA",
+        "months": 12,
+        "total": 26500
+      }
+    ],
+    "reviews": [
+      {
+        "user": "Caner Y.",
+        "rating": 5,
+        "comment": "Evin havası tamamen değişti. Yerçekimsiz gibi duruyor!",
+        "pos": {
+          "top": 10,
+          "left": 20
+        }
+      },
+      {
+        "user": "Elif A.",
+        "rating": 4,
+        "comment": "Görsel olarak büyüleyici. Montaj hizmeti çok kaliteliydi.",
+        "pos": {
+          "top": 40,
+          "left": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "slug": "nebula-lambader",
+    "name": "Nebula Akıllı Lambader",
+    "category": "smart",
+    "price": 12450,
+    "manufacturer": "Nebula Smart",
+    "lumens": 3200,
+    "wattage": 30,
+    "material": "Karbon Fiber & Polimer",
+    "description": "Akıllı ev sistemleriyle tam entegre Nebula, sesinizle kontrol edebileceğiniz bir ışık şöleni sunar.",
+    "features": [
+      {
+        "label": "Işık Gücü",
+        "value": "3200 Lümen"
+      },
+      {
+        "label": "Enerji Sınıfı",
+        "value": "A+"
+      },
+      {
+        "label": "Malzeme",
+        "value": "Karbon Fiber & Polimer"
+      }
+    ],
+    "installment_plans": [
+      {
+        "bank": "Maximum",
+        "months": 9,
+        "total": 12450
+      }
+    ],
+    "reviews": [
+      {
+        "user": "Selin T.",
+        "rating": 5,
+        "comment": "Yatak odası için ideal. Işık kademeleri çok iyi.",
+        "pos": {
+          "top": 15,
+          "left": 30
+        }
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "slug": "zenith-modern-avize",
+    "name": "Zenith Modern Avize",
+    "category": "chandeliers",
+    "price": 32500,
+    "manufacturer": "Zenith Architecture",
+    "lumens": 5200,
+    "wattage": 60,
+    "material": "Lazer Kesim Alüminyum",
+    "description": "Minimalist hatların ihtişamla buluştuğu Zenith, modern mimarinin zirvesini temsil eder.",
+    "features": [
+      {
+        "label": "Çap",
+        "value": "90 cm"
+      }
+    ],
+    "installment_plans": [],
+    "reviews": []
+  },
+  {
+    "id": "4",
+    "slug": "aura-akilli-panel",
+    "name": "Aura Akıllı Işık Paneli",
+    "category": "smart",
+    "price": 8750,
+    "manufacturer": "Aura Labs",
+    "lumens": 1800,
+    "wattage": 20,
+    "material": "Difüzörlü Polikarbonat",
+    "description": "Duvarlarınızı bir sanat eserine dönüştüren Aura, 16 milyon renk seçeneğiyle ruh halinizi yansıtır.",
+    "features": [
+      {
+        "label": "Bağlantı",
+        "value": "Wi-Fi 6 & Matter"
+      }
+    ],
+    "installment_plans": [],
+    "reviews": []
+  },
+  {
+    "id": "5",
+    "slug": "luna-gece-lambasi",
+    "name": "Luna Manyetik Gece Lambası",
+    "category": "smart",
+    "price": 4200,
+    "manufacturer": "HomeSync Premium",
+    "lumens": 800,
+    "wattage": 10,
+    "material": "Fırçalanmış Çelik & Cam",
+    "description": "Havada asılı kalan manyetik küresiyle Luna, gecelerinize büyüleyici bir ışık katar.",
+    "features": [],
+    "installment_plans": [],
+    "reviews": []
+  },
+  {
+    "id": "6",
+    "slug": "titan-dis-mekan",
+    "name": "Titan Dış Mekan Aydınlatma",
+    "category": "outdoor",
+    "price": 15900,
+    "manufacturer": "Titan Heavy Industries",
+    "lumens": 7000,
+    "wattage": 100,
+    "material": "Paslanmaz Çelik & Temperli Cam",
+    "description": "Zorlu hava koşullarına dayanıklı Titan, bahçenizi profesyonel bir stadyum şıklığına kavuşturur.",
+    "features": [],
+    "installment_plans": [],
+    "reviews": []
+  }
+]
