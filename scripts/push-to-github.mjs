@@ -11,7 +11,7 @@ async function deploy() {
         // 1. Initialize repo if not exist
         if (!fs.existsSync(path.join(dir, '.git'))) {
             console.log('Initializing git repository...');
-            await git.init({ fs, dir });
+            await git.init({ fs, dir, defaultBranch: 'main' });
         }
 
         // 2. Add files (filtering by statusMatrix which respects .gitignore)
@@ -25,7 +25,7 @@ async function deploy() {
 
         // 3. Commit
         console.log('Committing...');
-        await git.commit({
+        const sha = await git.commit({
             fs,
             dir,
             author: {
@@ -34,6 +34,14 @@ async function deploy() {
             },
             message: 'Initial deployment via Antigravity AI'
         });
+        console.log(`Committed with SHA: ${sha}`);
+
+        // Ensure we are on main
+        try {
+            await git.branch({ fs, dir, ref: 'main', checkout: true });
+        } catch (e) {
+            // If branch already exists or other error, ignore for now
+        }
 
         // 4. Push
         console.log('Pushing to GitHub...');
@@ -50,6 +58,7 @@ async function deploy() {
             remote: 'origin',
             ref: 'main',
             url: remoteUrl,
+            force: true,
             onAuth: () => ({ username: token })
         });
 
